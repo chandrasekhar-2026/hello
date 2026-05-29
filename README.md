@@ -1,2 +1,3 @@
 # hello
-My first repositpry in GitHub
+My first repository in GitHub
+This is comment
